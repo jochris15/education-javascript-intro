@@ -100,12 +100,24 @@ const punyaKTP = true;
 
 //! CONDITIONAL
 let nilai = 85;
-if (nilai >= 90) {
-    console.log("Nilai A");
-} else if (nilai >= 80) {
-    console.log("Nilai B");
-} else if (nilai >= 70) {
-    console.log("Nilai C");
-} else {
-    console.log("Nilai D");
-}
+// if (nilai >= 90) {
+//     console.log("Nilai A");
+// } else if (nilai >= 80) {
+//     console.log("Nilai B");
+// } else if (nilai >= 70) {
+//     console.log("Nilai C");
+// } else {
+//     console.log("Nilai D");
+// }
+
+
+//! Template Literal
+let name = "John";
+let greeting = `Hello, my name is ${name}`;
+// console.log(greeting); // Output: Hello, my name is John
+
+//! Concatenation
+let firstName = "John";
+let lastName = "Doe";
+let fullName = firstName + " " + lastName;
+console.log(fullName); // Output: John Doe

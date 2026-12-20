@@ -127,3 +127,10 @@ Dalam JavaScript, `Truthy Falsy` adalah sebuah value yang menjadi boolean jika b
 - if (null)
 - if (undefined)
 - if (NaN)
+
+
+## Template Literal
+Dalam JavaScript, `Template Literal` adalah cara untuk membuat string yang lebih fleksibel dan mudah dibaca. Template literal menggunakan backticks (`` ` ``) sebagai pembatas string, dan memungkinkan penggunaan ekspresi di dalam string dengan sintaks `${expression}`.
+
+## Concatenation
+Dalam JavaScript, `Concatenation` adalah proses menggabungkan dua atau lebih string menjadi satu string. Operator yang digunakan untuk melakukan concatenation adalah tanda tambah (`+`).
